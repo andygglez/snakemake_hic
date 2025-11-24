@@ -1,0 +1,21 @@
+general:
+  analysis: hic
+  organism: mm10
+  single/pair-ended: pe
+  gzipped: true
+  restrict: true
+inputs:
+  sample_folder: samples
+  samples:
+  - NSD2KO.
+  - PA.
+  - QuiKO.
+references:
+  reference_genome: /home/andygg98/projects/rrg-majewski-ab/andygg98/references/mm10/mm10.fa
+  chromSizes: /home/andygg98/projects/rrg-majewski-ab/andygg98/references/mm10/mm10.chrom.sizes
+  chrom_list: /home/andygg98/projects/rrg-majewski-ab/andygg98/references/mm10/mm10.chroms
+  restriction_enzyme: /home/andygg98/projects/rrg-majewski-ab/andygg98/references/mm10/mm10.arima.bed
+  blacklist: /home/andygg98/projects/rrg-majewski-ab/andygg98/references/mm10/mm10.blacklist.bed
+  assembly_arms: /lustre06/project/6007495/andygg98/references/mm10/mm10.arms.bed
+alignment:
+  threads: 16
